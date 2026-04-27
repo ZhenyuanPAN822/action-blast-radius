@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Action Blast Radius</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">GitHub Actions risk map</p>
+          <h1>Action Blast Radius</h1>
+          <p class="lede">Scan real workflow files and see which triggers, permissions, actions, and secrets create the biggest CI/CD blast radius.</p>
+        </div>
+        <div class="scan-panel">
+          <label for="target">Repo root or workflow folder</label>
+          <div class="input-row">
+            <input id="target" />
+            <button id="scan">Scan</button>
+          </div>
+          <p class="hint">Default sample path is preloaded. Use a local repo path such as <code>C:\work\my-repo</code>.</p>
+        </div>
+      </section>
+
+      <section class="summary" id="summary"></section>
+      <section class="grid">
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Findings</h2>
+            <a id="download" href="#" target="_blank">Markdown report</a>
+          </div>
+          <div id="findings" class="findings"></div>
+        </div>
+        <div class="panel">
+          <h2>Workflow inventory</h2>
+          <div id="inventory" class="inventory"></div>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
